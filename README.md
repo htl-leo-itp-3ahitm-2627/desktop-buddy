@@ -59,3 +59,11 @@ For the full feature list, see [Milestone v0.1](https://github.com/htl-leo-itp-3
 ## Getting Started
 
 We'll add how to start the program once it's ready here!
+
+### Agent Skills
+
+Restore the project’s pinned agent skills from the repository root:
+
+```sh
+npx skills install --frozen-lockfile
+```

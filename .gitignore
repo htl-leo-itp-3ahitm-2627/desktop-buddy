@@ -1,2 +1,5 @@
 # macOS temp
 .DS_Store
+
+# Installed agent skills
+/.agents/skills/
