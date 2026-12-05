@@ -3,3 +3,7 @@
 
 # Installed agent skills
 /.agents/skills/
+
+# Luna app
+/node_modules/
+/out/
