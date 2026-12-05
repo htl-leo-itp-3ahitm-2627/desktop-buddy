@@ -1,0 +1,27 @@
+:root {
+  color: #24211f;
+  background: #f7f4ed;
+  font-family:
+    "Comic Sans MS", "Chalkboard SE", "Segoe Print", "Comic Neue", Z003, cursive;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  display: grid;
+  min-height: 100vh;
+  place-content: center;
+  justify-items: center;
+  gap: 16px;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: normal;
+  line-height: 1.15;
+}
