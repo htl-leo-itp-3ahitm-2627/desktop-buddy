@@ -1,0 +1,13 @@
+{
+  "files": {
+    "includes": [
+      "**",
+      "!**/dist",
+      "!**/coverage",
+      "!**/pnpm-lock.yaml",
+      "!plan.md",
+      "!deep-research-report.md"
+    ]
+  },
+  "formatter": { "indentStyle": "space" }
+}
