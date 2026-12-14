@@ -58,20 +58,16 @@ For the full feature list, see [Milestone v0.1](https://github.com/htl-leo-itp-3
 
 ## Getting Started
 
-Install Node.js 26.14.0 (also pinned in `.node-version`) and pnpm 12.26.0. Check
-your versions with `node --version` and `pnpm --version`. See the
-[Node.js downloads](https://nodejs.org/en/download/) and
-[pnpm installation guide](https://pnpm.io/installation).
+### Prerequisites
+
+Install Node.js and pnpm.
 
 - **Linux** requires a glibc-based distribution, a graphical Wayland or X11
   session, and Electron runtime libraries including GTK, NSS, and ALSA.
 - **Windows** requires Windows 10 or later on x64 or ARM64.
 - **macOS** requires macOS 13 or later on Intel or Apple Silicon.
 
-Installation needs access to the npm registry and to GitHub Releases for the
-Electron binary.
-See the [Electron installation guide](https://www.electronjs.org/docs/latest/tutorial/installation)
-and [platform support notes](https://www.electronjs.org/docs/latest/breaking-changes).
+### Running
 
 From the repository root, run these commands to install the locked dependencies
 and launch Luna.
