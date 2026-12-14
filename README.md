@@ -95,7 +95,7 @@ pnpm dev
 | OS | Desktop session | Install and checks | Development | Preview |
 | --- | --- | --- | --- | --- |
 | Arch Linux x86_64 (kernel 7.3.6) | Openbox 3.6.1 on X11 (Xvfb) | Passed | Passed, native close button | Passed, native close button |
-| Windows | Pending | Pending | Pending | Pending |
+| Windows 11 Home 25H2 x64 (build 26200.9974) | Windows desktop | Passed with LF checkout (`core.autocrlf=false`) | Passed, native close button | Passed, native close button |
 | macOS | Pending | Pending | Pending | Pending |
 
 An additional development launch on Hyprland 0.57.2 (Wayland) rendered the
