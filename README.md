@@ -96,7 +96,7 @@ pnpm dev
 | --- | --- | --- | --- | --- |
 | Arch Linux x86_64 (kernel 7.3.6) | Openbox 3.6.1 on X11 (Xvfb) | Passed | Passed, native close button | Passed, native close button |
 | Windows 11 Home 25H2 x64 (build 26200.9974) | Windows desktop | Passed with LF checkout (`core.autocrlf=false`) | Passed, native close button | Passed, native close button |
-| macOS | Pending | Pending | Pending | Pending |
+| macOS 26.5.2 (25F84) arm64 | Aqua | Passed (Node 26.5.0, engine warning) | Passed, window closed via script | Passed, window closed via script |
 
 An additional development launch on Hyprland 0.57.2 (Wayland) rendered the
 window in the compositor's tiled layout and closed through its close action.
