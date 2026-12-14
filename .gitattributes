@@ -1,0 +1,7 @@
+# Keep Biome-managed files in LF on every platform.
+/biome.json text eol=lf
+/electron.vite.config.ts text eol=lf
+/package.json text eol=lf
+/tsconfig.json text eol=lf
+/vitest.config.mts text eol=lf
+/src/** text=auto eol=lf
